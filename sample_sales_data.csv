@@ -1,0 +1,301 @@
+OrderID,OrderDate,Region,Customer,Segment,Product,Category,Quantity,UnitPrice,Sales,Cost,Profit
+1204,2025-10-03,Central,Customer_119,Consumer,Laptop,Computers,1,615.56,619.64,485.47,134.17
+1267,2024-07-26,South,Customer_8,Consumer,Smartphone,Phones,1,426.09,449.3,330.22,119.08
+1153,2025-07-27,Central,Customer_102,Corporate,Tablet,Computers,4,25.2,106.54,85.9,20.64
+1010,2024-08-02,South,Customer_55,Home Office,Laptop,Computers,1,582.43,569.35,361.06,208.29
+1234,2024-12-14,East,Customer_59,Home Office,Smartphone,Phones,5,438.7,2244.95,1767.43,477.52
+1227,2024-05-23,West,Customer_98,Home Office,Headphones,Accessories,1,493.98,432.69,261.55,171.14
+1197,2024-04-22,North,Customer_6,Home Office,Printer,Peripherals,1,-24.62,10.0,8.49,1.51
+1110,2024-01-28,South,Customer_82,Home Office,Smartphone,Phones,2,316.04,679.64,566.3,113.34
+1006,2024-01-21,Central,Customer_4,Home Office,Tablet,Computers,2,230.86,469.61,346.66,122.95
+1176,2025-10-10,South,Customer_50,Consumer,Tablet,Computers,1,207.5,208.77,160.23,48.54
+1238,2025-05-25,South,Customer_62,Home Office,Tablet,Computers,1,179.33,188.97,128.6,60.37
+1058,2024-04-01,South,Customer_40,Home Office,Monitor,Accessories,1,144.73,137.73,116.93,20.8
+1219,2024-07-02,North,Customer_113,Corporate,Tablet,Computers,1,351.74,350.9,219.5,131.4
+1046,2025-10-08,Central,Customer_112,Consumer,Tablet,Computers,5,383.35,1964.29,1604.27,360.02
+1183,2025-01-08,West,Customer_96,Home Office,Headphones,Accessories,3,556.36,1709.57,1341.1,368.47
+1222,2024-10-20,East,Customer_63,Consumer,Headphones,Accessories,3,314.63,955.37,778.0,177.37
+1290,2024-06-09,East,Customer_113,Corporate,Tablet,Computers,2,447.81,899.51,636.6,262.91
+1212,2024-02-22,East,Customer_109,Consumer,Printer,Peripherals,1,191.36,184.95,111.82,73.13
+1149,2024-03-26,Central,Customer_39,Consumer,Headphones,Accessories,2,437.47,893.33,750.99,142.34
+1166,2024-08-12,South,Customer_59,Consumer,Monitor,Accessories,3,373.66,1114.0,869.35,244.65
+1079,2025-03-31,South,Customer_63,Corporate,Tablet,Computers,1,395.29,408.05,291.69,116.36
+1114,2024-02-17,East,Customer_95,Consumer,Tablet,Computers,4,373.04,1364.78,1051.9,312.88
+1250,2025-09-02,North,Customer_20,Consumer,Printer,Peripherals,1,199.51,203.02,170.58,32.44
+1251,2024-09-19,East,Customer_32,Consumer,Monitor,Accessories,1,307.53,323.39,253.49,69.9
+1105,2024-10-15,Central,Customer_86,Consumer,Printer,Peripherals,1,398.12,413.33,257.02,156.31
+1043,2025-05-19,East,Customer_21,Corporate,Laptop,Computers,1,618.53,684.81,447.31,237.5
+1282,2024-04-21,West,Customer_85,Corporate,Headphones,Accessories,1,368.49,361.28,250.7,110.58
+1296,2024-05-14,West,Customer_38,Home Office,Tablet,Computers,3,168.95,519.86,350.29,169.57
+1158,2024-12-05,South,Customer_6,Consumer,Tablet,Computers,1,99.89,109.15,69.1,40.05
+1239,2024-05-26,Central,Customer_77,Home Office,Smartphone,Phones,5,494.82,2353.02,1895.03,457.99
+1018,2025-10-23,North,Customer_30,Home Office,Laptop,Computers,1,335.17,342.25,216.71,125.54
+1165,2024-07-08,Central,Customer_7,Corporate,Tablet,Computers,1,272.08,269.05,166.02,103.03
+1034,2025-05-25,Central,Customer_115,Corporate,Printer,Peripherals,1,93.56,99.77,83.22,16.55
+1025,2024-10-03,West,Customer_35,Corporate,Tablet,Computers,1,167.61,176.8,126.62,50.18
+1216,2024-09-03,East,Customer_104,Home Office,Printer,Peripherals,1,162.02,177.5,135.24,42.26
+1120,2025-06-30,North,Customer_27,Corporate,Smartphone,Phones,5,524.22,2753.45,2188.01,565.44
+1008,2024-05-01,Central,Customer_29,Corporate,Printer,Peripherals,1,48.79,44.83,36.36,8.47
+1091,2024-01-15,West,Customer_114,Consumer,Tablet,Computers,1,212.06,213.41,135.93,77.48
+1047,2024-01-21,East,Customer_65,Home Office,Printer,Peripherals,3,34.08,100.28,70.11,30.17
+1074,2025-07-09,South,Customer_58,Home Office,Tablet,Computers,1,312.06,333.0,239.76,93.24
+1094,2024-12-09,Central,Customer_67,Home Office,Printer,Peripherals,1,134.34,138.21,102.41,35.8
+1077,2024-09-26,North,Customer_84,Consumer,Monitor,Accessories,1,119.71,120.41,94.11,26.3
+1287,2024-12-03,South,Customer_47,Home Office,Laptop,Computers,1,543.36,544.95,442.39,102.56
+1061,2025-03-03,North,Customer_3,Corporate,Tablet,Computers,1,319.41,302.79,211.06,91.73
+1078,2024-09-27,North,Customer_119,Consumer,Monitor,Accessories,1,379.91,377.94,254.92,123.02
+1064,2024-07-24,North,Customer_9,Consumer,Printer,Peripherals,1,502.7,459.21,381.05,78.16
+1235,2025-10-21,East,Customer_30,Corporate,Smartphone,Phones,1,424.41,405.06,244.9,160.16
+1230,2024-05-03,South,Customer_89,Corporate,Smartphone,Phones,1,313.92,306.63,233.92,72.71
+1112,2024-07-19,North,Customer_55,Home Office,Laptop,Computers,2,529.79,1096.47,877.05,219.42
+1232,2024-11-21,West,Customer_68,Home Office,Smartphone,Phones,1,694.42,681.05,475.98,205.07
+1181,2025-11-14,North,Customer_49,Home Office,Monitor,Accessories,1,121.63,138.3,113.58,24.72
+1145,2025-06-08,East,Customer_90,Corporate,Headphones,Accessories,4,462.24,1860.52,1571.64,288.88
+1240,2024-05-27,North,Customer_38,Consumer,Smartphone,Phones,1,452.78,455.79,287.63,168.16
+1076,2024-07-20,South,Customer_57,Consumer,Headphones,Accessories,4,280.47,1124.66,845.77,278.89
+1298,2025-02-04,West,Customer_59,Consumer,Headphones,Accessories,1,99.73,100.07,60.11,39.96
+1279,2024-04-13,West,Customer_61,Consumer,Headphones,Accessories,1,7.98,10.0,8.17,1.83
+1098,2024-03-03,West,Customer_119,Corporate,Smartphone,Phones,1,98.86,104.14,71.27,32.87
+1093,2025-06-04,Central,Customer_54,Consumer,Laptop,Computers,1,396.27,414.14,289.6,124.54
+1193,2024-09-24,West,Customer_44,Corporate,Tablet,Computers,2,227.62,440.23,356.35,83.88
+1026,2024-06-09,Central,Customer_88,Consumer,Printer,Peripherals,1,201.34,206.62,124.76,81.86
+1233,2025-04-08,West,Customer_71,Home Office,Smartphone,Phones,5,535.27,2846.92,2246.97,599.95
+1060,2025-03-30,West,Customer_32,Consumer,Monitor,Accessories,5,228.51,1108.24,694.52,413.72
+1007,2025-09-06,South,Customer_84,Home Office,Monitor,Accessories,1,107.57,104.36,69.62,34.74
+1186,2025-04-16,West,Customer_50,Consumer,Headphones,Accessories,1,639.66,618.86,413.35,205.51
+1174,2025-03-31,East,Customer_35,Consumer,Laptop,Computers,5,553.74,2946.75,2327.22,619.53
+1031,2025-07-14,West,Customer_59,Home Office,Headphones,Accessories,1,117.54,113.43,78.76,34.67
+1023,2025-01-20,North,Customer_82,Home Office,Printer,Peripherals,1,498.32,486.79,297.88,188.91
+1257,2024-10-30,North,Customer_81,Consumer,Monitor,Accessories,1,42.16,45.2,32.91,12.29
+1057,2024-12-05,West,Customer_119,Consumer,Monitor,Accessories,4,376.54,1425.86,882.41,543.45
+1187,2024-08-20,West,Customer_22,Home Office,Smartphone,Phones,1,360.05,348.09,254.32,93.77
+1109,2024-02-10,Central,Customer_92,Consumer,Smartphone,Phones,1,389.25,369.32,277.55,91.77
+1127,2025-02-01,North,Customer_112,Corporate,Printer,Peripherals,1,372.05,344.12,284.92,59.2
+1231,2024-07-05,East,Customer_75,Home Office,Tablet,Computers,1,31.99,35.13,29.72,5.41
+1194,2025-05-24,East,Customer_33,Corporate,Headphones,Accessories,1,230.77,224.99,137.06,87.93
+1130,2024-01-15,South,Customer_85,Consumer,Tablet,Computers,1,200.61,195.89,125.64,70.25
+1283,2025-05-24,Central,Customer_59,Consumer,Headphones,Accessories,1,48.92,51.77,39.22,12.55
+1083,2024-12-03,Central,Customer_92,Home Office,Headphones,Accessories,1,137.13,148.61,121.65,26.96
+1085,2024-08-04,North,Customer_95,Home Office,Tablet,Computers,3,57.96,162.56,98.83,63.73
+1067,2025-01-22,Central,Customer_93,Consumer,Tablet,Computers,1,157.63,168.95,136.39,32.56
+1289,2025-11-11,South,Customer_71,Corporate,Laptop,Computers,1,603.37,537.43,422.81,114.62
+1164,2024-08-18,North,Customer_29,Corporate,Laptop,Computers,3,660.58,1932.64,1363.49,569.15
+1155,2024-01-28,Central,Customer_82,Home Office,Smartphone,Phones,3,346.75,1053.64,781.22,272.42
+1020,2024-12-09,West,Customer_59,Corporate,Laptop,Computers,1,717.19,692.9,425.82,267.08
+1125,2024-08-05,East,Customer_103,Corporate,Tablet,Computers,1,505.92,519.0,389.12,129.88
+1080,2025-04-06,South,Customer_116,Corporate,Headphones,Accessories,3,269.21,788.19,541.37,246.82
+1115,2025-05-17,Central,Customer_55,Home Office,Headphones,Accessories,1,332.88,337.8,255.39,82.41
+1119,2025-11-14,South,Customer_40,Consumer,Headphones,Accessories,1,505.87,505.05,375.4,129.65
+1073,2025-02-05,East,Customer_32,Consumer,Printer,Peripherals,3,390.56,1138.33,958.47,179.86
+1016,2025-10-25,East,Customer_80,Home Office,Monitor,Accessories,1,303.16,274.66,187.23,87.43
+1011,2024-11-26,East,Customer_28,Consumer,Smartphone,Phones,2,129.72,265.51,187.17,78.34
+1195,2025-01-20,West,Customer_96,Consumer,Laptop,Computers,5,520.28,2667.5,2020.48,647.02
+1102,2025-01-26,North,Customer_48,Consumer,Smartphone,Phones,1,398.68,407.68,318.29,89.39
+1069,2025-01-24,West,Customer_13,Consumer,Headphones,Accessories,2,274.96,572.12,447.13,124.99
+1225,2024-07-16,Central,Customer_67,Consumer,Smartphone,Phones,3,475.36,1548.78,1111.84,436.94
+1038,2024-07-08,West,Customer_9,Home Office,Tablet,Computers,1,364.67,344.41,270.35,74.06
+1017,2024-05-10,Central,Customer_91,Consumer,Smartphone,Phones,3,581.56,1731.49,1123.04,608.45
+1180,2024-08-21,West,Customer_116,Corporate,Tablet,Computers,1,578.66,588.5,448.76,139.74
+1148,2024-08-30,Central,Customer_39,Home Office,Tablet,Computers,1,394.42,397.82,294.06,103.76
+1275,2025-08-09,Central,Customer_98,Consumer,Monitor,Accessories,1,234.57,234.26,154.85,79.41
+1068,2024-01-02,Central,Customer_32,Corporate,Monitor,Accessories,1,282.8,275.95,202.43,73.52
+1229,2024-07-19,West,Customer_12,Consumer,Headphones,Accessories,1,495.72,532.92,352.73,180.19
+1070,2025-07-19,West,Customer_55,Corporate,Laptop,Computers,2,247.39,479.02,311.97,167.05
+1032,2025-04-19,East,Customer_32,Consumer,Tablet,Computers,1,18.44,19.47,14.87,4.6
+1184,2025-11-02,Central,Customer_115,Home Office,Printer,Peripherals,1,401.52,397.58,280.05,117.53
+1266,2025-10-20,South,Customer_20,Home Office,Monitor,Accessories,1,474.2,478.41,371.41,107.0
+1226,2025-05-25,North,Customer_93,Consumer,Tablet,Computers,1,187.16,182.65,113.75,68.9
+1141,2025-10-16,South,Customer_56,Corporate,Monitor,Accessories,1,412.92,404.77,302.31,102.46
+1019,2024-11-04,North,Customer_111,Consumer,Smartphone,Phones,5,203.81,917.62,721.26,196.36
+1182,2025-10-25,North,Customer_39,Corporate,Headphones,Accessories,1,-62.0,10.0,7.43,2.57
+1097,2025-04-16,South,Customer_83,Home Office,Headphones,Accessories,1,484.42,497.88,368.15,129.73
+1133,2025-11-21,West,Customer_108,Home Office,Monitor,Accessories,1,321.3,342.49,215.28,127.21
+1263,2024-01-09,West,Customer_88,Consumer,Smartphone,Phones,1,311.3,280.91,215.56,65.35
+1087,2025-01-14,North,Customer_62,Home Office,Laptop,Computers,1,267.23,251.73,156.85,94.88
+1249,2024-10-24,North,Customer_81,Home Office,Headphones,Accessories,1,44.55,43.49,30.64,12.85
+1246,2025-04-17,West,Customer_57,Corporate,Smartphone,Phones,1,166.36,175.13,125.66,49.47
+1117,2025-07-27,South,Customer_5,Home Office,Printer,Peripherals,1,137.93,138.31,90.91,47.4
+1147,2025-11-29,West,Customer_96,Home Office,Headphones,Accessories,1,253.84,235.93,176.66,59.27
+1293,2024-10-03,East,Customer_2,Home Office,Tablet,Computers,1,328.36,331.76,243.2,88.56
+1198,2025-09-04,South,Customer_108,Consumer,Laptop,Computers,4,785.35,3036.8,2389.86,646.94
+1207,2024-08-12,Central,Customer_107,Home Office,Laptop,Computers,1,310.76,320.0,262.53,57.47
+1056,2025-07-18,South,Customer_68,Corporate,Monitor,Accessories,1,209.89,208.8,173.55,35.25
+1173,2024-12-24,South,Customer_57,Corporate,Printer,Peripherals,2,282.63,620.26,385.6,234.66
+1185,2025-08-30,West,Customer_35,Consumer,Tablet,Computers,1,184.35,173.41,144.48,28.93
+1168,2025-01-11,Central,Customer_97,Corporate,Monitor,Accessories,1,-13.22,10.0,7.35,2.65
+1140,2024-08-18,West,Customer_67,Consumer,Printer,Peripherals,1,164.93,174.24,124.94,49.3
+1254,2025-09-15,West,Customer_117,Corporate,Monitor,Accessories,1,339.97,359.24,304.65,54.59
+1039,2025-11-17,West,Customer_60,Home Office,Headphones,Accessories,1,344.93,306.05,221.62,84.43
+1126,2025-05-17,South,Customer_21,Corporate,Printer,Peripherals,3,233.2,711.02,467.02,244.0
+1196,2025-01-21,North,Customer_29,Corporate,Monitor,Accessories,1,625.25,639.93,467.95,171.98
+1284,2025-04-17,East,Customer_42,Corporate,Laptop,Computers,1,147.07,154.95,114.22,40.73
+1138,2025-04-29,North,Customer_116,Corporate,Monitor,Accessories,1,416.1,419.76,308.01,111.75
+1113,2024-02-02,North,Customer_43,Consumer,Smartphone,Phones,3,313.94,909.76,690.0,219.76
+1169,2024-10-09,Central,Customer_115,Home Office,Headphones,Accessories,1,285.4,288.72,242.18,46.54
+1118,2024-04-08,Central,Customer_19,Home Office,Smartphone,Phones,1,119.9,115.32,90.25,25.07
+1278,2025-02-25,East,Customer_75,Consumer,Headphones,Accessories,3,375.88,1229.99,845.18,384.81
+1272,2024-04-29,North,Customer_6,Home Office,Headphones,Accessories,1,314.18,281.38,177.67,103.71
+1156,2025-09-11,East,Customer_105,Consumer,Monitor,Accessories,5,49.86,247.79,178.7,69.09
+1177,2024-11-13,South,Customer_28,Home Office,Printer,Peripherals,1,62.35,70.47,47.79,22.68
+1179,2024-08-12,West,Customer_8,Corporate,Monitor,Accessories,1,348.53,362.33,222.37,139.96
+1003,2024-09-27,North,Customer_95,Home Office,Printer,Peripherals,1,445.05,415.15,318.52,96.63
+1116,2025-02-10,North,Customer_10,Consumer,Monitor,Accessories,1,549.71,506.3,348.76,157.54
+1144,2024-02-05,Central,Customer_86,Corporate,Smartphone,Phones,1,416.46,412.63,275.67,136.96
+1178,2025-11-07,West,Customer_43,Corporate,Laptop,Computers,1,327.11,337.18,212.03,125.15
+1121,2025-09-04,South,Customer_14,Home Office,Printer,Peripherals,1,348.81,332.95,240.89,92.06
+1211,2024-05-09,East,Customer_65,Consumer,Headphones,Accessories,1,347.88,314.96,198.1,116.86
+1261,2024-02-06,Central,Customer_38,Corporate,Headphones,Accessories,3,252.53,754.04,565.29,188.75
+1128,2025-01-27,West,Customer_26,Consumer,Laptop,Computers,1,409.67,400.66,313.13,87.53
+1075,2024-06-10,West,Customer_36,Consumer,Tablet,Computers,1,339.06,359.62,288.15,71.47
+1030,2024-09-09,East,Customer_84,Consumer,Printer,Peripherals,3,420.55,1289.84,983.98,305.86
+1084,2024-02-22,South,Customer_38,Consumer,Headphones,Accessories,1,261.41,266.02,174.5,91.52
+1270,2024-05-31,East,Customer_52,Home Office,Headphones,Accessories,1,545.75,539.93,326.3,213.63
+1108,2024-08-18,Central,Customer_35,Consumer,Laptop,Computers,1,362.61,367.34,233.15,134.19
+1224,2025-09-01,Central,Customer_113,Home Office,Smartphone,Phones,1,541.32,564.6,367.04,197.56
+1159,2024-11-26,West,Customer_109,Home Office,Tablet,Computers,4,415.45,1757.47,1415.9,341.57
+1281,2024-08-14,North,Customer_43,Consumer,Printer,Peripherals,1,433.48,448.53,372.92,75.61
+1247,2024-05-30,South,Customer_33,Consumer,Smartphone,Phones,2,372.09,782.98,478.33,304.65
+1223,2024-10-06,East,Customer_44,Corporate,Tablet,Computers,5,198.45,1069.11,724.84,344.27
+1066,2025-07-15,East,Customer_63,Home Office,Tablet,Computers,1,233.8,251.65,212.98,38.67
+1199,2025-09-16,Central,Customer_31,Consumer,Laptop,Computers,1,113.15,108.18,72.29,35.89
+1086,2024-07-06,North,Customer_41,Home Office,Monitor,Accessories,1,-71.88,10.0,8.24,1.76
+1214,2025-11-02,West,Customer_20,Home Office,Smartphone,Phones,2,316.67,648.91,514.4,134.51
+1160,2025-10-01,West,Customer_114,Corporate,Laptop,Computers,1,448.76,479.26,295.6,183.66
+1013,2024-03-28,East,Customer_78,Corporate,Laptop,Computers,1,366.61,364.27,299.3,64.97
+1036,2025-04-20,Central,Customer_12,Corporate,Tablet,Computers,1,530.56,575.34,450.44,124.9
+1029,2024-01-22,South,Customer_113,Home Office,Laptop,Computers,1,294.84,297.85,239.11,58.74
+1143,2025-06-24,North,Customer_116,Home Office,Printer,Peripherals,1,488.76,488.32,305.56,182.76
+1285,2024-04-08,West,Customer_106,Home Office,Laptop,Computers,1,127.32,138.58,83.66,54.92
+1255,2025-07-25,East,Customer_55,Home Office,Headphones,Accessories,1,58.42,53.9,38.62,15.28
+1171,2025-09-19,West,Customer_34,Corporate,Tablet,Computers,1,498.25,480.7,360.32,120.38
+1052,2024-11-11,South,Customer_31,Consumer,Smartphone,Phones,1,616.56,557.53,437.8,119.73
+1096,2025-10-09,East,Customer_34,Consumer,Printer,Peripherals,1,-76.5,10.0,7.62,2.38
+1209,2025-02-06,Central,Customer_102,Consumer,Smartphone,Phones,3,434.44,1293.38,776.39,516.99
+1248,2025-02-18,North,Customer_52,Consumer,Headphones,Accessories,1,325.9,293.35,212.19,81.16
+1042,2024-08-31,East,Customer_44,Home Office,Monitor,Accessories,1,48.65,40.47,25.12,15.35
+1090,2024-06-05,North,Customer_111,Home Office,Monitor,Accessories,1,244.72,245.41,193.87,51.54
+1245,2025-10-02,North,Customer_74,Consumer,Headphones,Accessories,1,347.54,374.78,285.8,88.98
+1137,2024-04-05,East,Customer_78,Corporate,Smartphone,Phones,1,411.76,381.19,321.68,59.51
+1027,2025-04-04,North,Customer_106,Consumer,Smartphone,Phones,4,878.06,3527.02,2719.3,807.72
+1294,2025-05-18,West,Customer_29,Consumer,Monitor,Accessories,1,288.14,281.23,196.85,84.38
+1142,2024-06-19,East,Customer_41,Home Office,Laptop,Computers,1,485.22,529.33,388.32,141.01
+1201,2025-11-29,South,Customer_90,Corporate,Monitor,Accessories,2,105.16,201.35,121.07,80.28
+1001,2024-04-12,North,Customer_95,Consumer,Printer,Peripherals,1,591.0,595.34,394.48,200.86
+1269,2025-02-07,East,Customer_16,Corporate,Monitor,Accessories,1,278.64,266.18,205.5,60.68
+1273,2025-11-03,East,Customer_33,Home Office,Headphones,Accessories,1,140.1,143.64,92.95,50.69
+1101,2025-08-15,Central,Customer_17,Corporate,Tablet,Computers,3,276.09,865.87,718.11,147.76
+1260,2025-03-28,South,Customer_53,Consumer,Laptop,Computers,1,251.24,264.72,185.24,79.48
+1256,2024-01-02,Central,Customer_8,Home Office,Smartphone,Phones,3,512.4,1482.07,1039.42,442.65
+1172,2024-09-15,East,Customer_63,Home Office,Tablet,Computers,1,397.86,386.03,324.47,61.56
+1099,2024-05-18,North,Customer_80,Corporate,Laptop,Computers,4,237.72,979.19,709.48,269.71
+1037,2025-11-30,North,Customer_81,Consumer,Laptop,Computers,1,523.82,483.81,395.17,88.64
+1062,2025-05-23,Central,Customer_76,Consumer,Monitor,Accessories,1,130.26,121.55,80.83,40.72
+1151,2025-11-12,Central,Customer_42,Home Office,Monitor,Accessories,1,454.47,471.97,383.25,88.72
+1237,2024-12-11,Central,Customer_24,Home Office,Printer,Peripherals,5,259.38,1246.29,1022.75,223.54
+1203,2024-01-02,North,Customer_40,Consumer,Monitor,Accessories,1,386.12,386.81,287.33,99.48
+1243,2025-07-04,North,Customer_38,Home Office,Laptop,Computers,1,547.71,601.84,451.0,150.84
+1012,2025-04-03,North,Customer_49,Consumer,Smartphone,Phones,1,290.06,292.89,176.11,116.78
+1297,2024-07-13,East,Customer_107,Corporate,Monitor,Accessories,2,126.61,251.32,202.05,49.27
+1268,2024-05-10,East,Customer_96,Home Office,Tablet,Computers,1,64.4,66.43,42.85,23.58
+1028,2024-11-09,East,Customer_35,Corporate,Laptop,Computers,1,501.61,524.84,420.0,104.84
+1220,2024-05-02,South,Customer_73,Corporate,Headphones,Accessories,3,444.8,1341.58,905.02,436.56
+1005,2024-03-12,North,Customer_28,Consumer,Laptop,Computers,2,182.51,360.58,295.99,64.59
+1123,2025-10-04,South,Customer_111,Consumer,Printer,Peripherals,1,258.27,290.63,213.6,77.03
+1033,2024-02-28,Central,Customer_34,Home Office,Printer,Peripherals,1,81.26,86.47,57.52,28.95
+1205,2024-08-07,Central,Customer_117,Home Office,Smartphone,Phones,1,343.26,352.64,225.46,127.18
+1163,2025-04-17,South,Customer_89,Home Office,Tablet,Computers,1,235.17,262.19,194.89,67.3
+1210,2025-09-29,North,Customer_69,Corporate,Monitor,Accessories,1,128.38,133.91,86.81,47.1
+1286,2024-06-01,Central,Customer_53,Corporate,Laptop,Computers,1,517.66,490.51,387.42,103.09
+1139,2025-02-10,South,Customer_6,Corporate,Monitor,Accessories,1,90.96,85.88,60.06,25.82
+1063,2024-02-04,North,Customer_91,Consumer,Tablet,Computers,1,509.16,471.16,314.61,156.55
+1136,2025-07-17,North,Customer_56,Home Office,Laptop,Computers,1,605.82,584.67,391.38,193.29
+1129,2024-07-25,East,Customer_106,Corporate,Headphones,Accessories,1,430.75,445.23,308.82,136.41
+1291,2025-08-02,West,Customer_4,Consumer,Printer,Peripherals,4,72.0,310.04,201.31,108.73
+1009,2025-04-11,Central,Customer_104,Corporate,Headphones,Accessories,4,77.84,332.99,220.95,112.04
+1071,2024-04-15,West,Customer_7,Home Office,Headphones,Accessories,1,119.18,115.18,94.4,20.78
+1265,2024-04-08,South,Customer_15,Corporate,Printer,Peripherals,1,55.52,51.32,38.56,12.76
+1065,2024-03-21,East,Customer_66,Consumer,Laptop,Computers,1,471.31,495.75,317.88,177.87
+1045,2025-04-29,East,Customer_98,Home Office,Printer,Peripherals,5,298.68,1618.49,1256.69,361.8
+1280,2024-09-10,West,Customer_42,Corporate,Smartphone,Phones,5,349.82,1767.13,1187.81,579.32
+1157,2025-07-09,East,Customer_104,Consumer,Tablet,Computers,1,380.46,400.57,280.65,119.92
+1041,2025-07-20,North,Customer_114,Home Office,Laptop,Computers,5,388.31,2037.08,1709.52,327.56
+1124,2024-01-05,South,Customer_4,Corporate,Tablet,Computers,1,462.14,451.2,272.1,179.1
+1276,2025-09-16,East,Customer_6,Home Office,Printer,Peripherals,3,306.01,941.3,591.4,349.9
+1217,2025-03-14,West,Customer_56,Corporate,Monitor,Accessories,1,155.64,154.33,124.29,30.04
+1154,2025-10-07,South,Customer_11,Home Office,Printer,Peripherals,1,427.78,413.45,285.57,127.88
+1024,2024-07-10,Central,Customer_32,Home Office,Tablet,Computers,1,148.0,146.05,91.07,54.98
+1262,2024-06-08,South,Customer_91,Corporate,Laptop,Computers,1,334.96,322.23,264.53,57.7
+1111,2024-05-14,Central,Customer_33,Corporate,Smartphone,Phones,5,323.74,1518.19,1262.55,255.64
+1082,2024-10-22,East,Customer_37,Corporate,Headphones,Accessories,1,-14.62,10.0,7.74,2.26
+1208,2025-01-19,South,Customer_90,Consumer,Printer,Peripherals,5,406.03,2020.53,1214.92,805.61
+1213,2025-11-14,West,Customer_56,Consumer,Headphones,Accessories,1,197.33,208.26,134.3,73.96
+1040,2025-07-16,East,Customer_111,Home Office,Monitor,Accessories,1,161.55,159.14,97.61,61.53
+1241,2025-05-03,East,Customer_39,Consumer,Tablet,Computers,4,505.25,2160.77,1627.57,533.2
+1292,2025-02-01,Central,Customer_91,Consumer,Printer,Peripherals,1,179.98,176.13,132.86,43.27
+1259,2025-10-13,South,Customer_71,Consumer,Tablet,Computers,1,481.34,524.77,401.79,122.98
+1200,2024-03-21,West,Customer_15,Home Office,Tablet,Computers,1,239.65,237.4,197.73,39.67
+1015,2024-04-09,North,Customer_11,Corporate,Monitor,Accessories,1,272.48,274.4,181.81,92.59
+1048,2024-06-15,South,Customer_48,Consumer,Monitor,Accessories,4,256.65,966.23,636.08,330.15
+1095,2024-05-08,East,Customer_86,Consumer,Smartphone,Phones,3,411.29,1179.89,776.73,403.16
+1264,2024-08-20,East,Customer_76,Home Office,Tablet,Computers,1,578.46,542.02,453.75,88.27
+1228,2025-08-31,West,Customer_92,Home Office,Tablet,Computers,2,327.08,645.76,543.65,102.11
+1274,2025-09-19,North,Customer_87,Consumer,Laptop,Computers,2,381.23,739.82,622.07,117.75
+1202,2024-04-22,East,Customer_78,Consumer,Smartphone,Phones,1,406.84,394.0,331.17,62.83
+1162,2024-12-13,West,Customer_52,Corporate,Printer,Peripherals,1,115.18,109.94,86.09,23.85
+1044,2024-05-10,North,Customer_113,Home Office,Headphones,Accessories,5,198.61,1005.43,837.25,168.18
+1218,2024-07-21,Central,Customer_42,Corporate,Printer,Peripherals,1,164.85,170.88,102.57,68.31
+1146,2024-06-08,Central,Customer_25,Consumer,Smartphone,Phones,3,361.48,1139.98,841.23,298.75
+1191,2025-03-17,South,Customer_24,Corporate,Headphones,Accessories,2,334.46,617.66,522.28,95.38
+1221,2025-02-04,West,Customer_4,Corporate,Monitor,Accessories,3,141.48,439.96,278.42,161.54
+1252,2024-05-23,Central,Customer_78,Corporate,Laptop,Computers,2,915.73,1863.27,1357.39,505.88
+1004,2024-04-16,North,Customer_55,Home Office,Monitor,Accessories,3,249.3,689.16,512.05,177.11
+1106,2025-01-13,East,Customer_14,Home Office,Monitor,Accessories,1,220.31,225.56,168.83,56.73
+1054,2024-08-29,North,Customer_99,Home Office,Headphones,Accessories,1,167.61,147.0,91.25,55.75
+1134,2025-07-28,East,Customer_15,Consumer,Monitor,Accessories,1,16.64,14.32,11.88,2.44
+1002,2025-03-11,South,Customer_18,Consumer,Smartphone,Phones,1,398.28,406.51,335.99,70.52
+1132,2025-04-05,East,Customer_83,Corporate,Laptop,Computers,1,212.49,227.53,178.85,48.68
+1104,2025-02-22,East,Customer_104,Home Office,Monitor,Accessories,3,113.55,351.53,275.62,75.91
+1050,2025-01-22,Central,Customer_63,Corporate,Laptop,Computers,1,425.42,465.0,322.94,142.06
+1081,2024-09-08,South,Customer_1,Corporate,Laptop,Computers,1,177.1,185.2,136.0,49.2
+1206,2025-07-19,West,Customer_26,Home Office,Headphones,Accessories,1,74.67,71.9,59.86,12.04
+1035,2025-11-12,West,Customer_29,Corporate,Monitor,Accessories,1,317.3,316.05,232.93,83.12
+1092,2024-03-05,South,Customer_77,Home Office,Monitor,Accessories,1,380.03,388.98,306.28,82.7
+1053,2024-01-14,North,Customer_94,Consumer,Monitor,Accessories,2,333.2,690.83,532.12,158.71
+1242,2025-10-01,Central,Customer_36,Consumer,Laptop,Computers,1,639.78,657.67,495.27,162.4
+1014,2025-01-07,North,Customer_59,Home Office,Smartphone,Phones,1,165.92,182.51,140.17,42.34
+1089,2024-02-10,North,Customer_9,Consumer,Monitor,Accessories,1,277.23,266.48,225.59,40.89
+1167,2025-01-19,West,Customer_68,Home Office,Tablet,Computers,1,230.85,237.26,198.95,38.31
+1295,2025-01-26,West,Customer_83,Consumer,Laptop,Computers,5,463.72,2470.98,1558.71,912.27
+1135,2024-08-28,South,Customer_34,Home Office,Smartphone,Phones,1,470.75,434.74,278.83,155.91
+1288,2024-06-11,West,Customer_57,Home Office,Monitor,Accessories,4,263.44,991.51,655.9,335.61
+1244,2024-12-03,South,Customer_112,Home Office,Printer,Peripherals,2,163.04,325.69,208.77,116.92
+1055,2024-12-11,South,Customer_61,Home Office,Tablet,Computers,1,453.82,447.32,377.75,69.57
+1051,2025-08-23,North,Customer_113,Corporate,Laptop,Computers,2,331.24,623.66,441.93,181.73
+1175,2025-02-14,East,Customer_11,Home Office,Smartphone,Phones,2,405.96,812.38,670.9,141.48
+1190,2025-05-11,North,Customer_83,Consumer,Printer,Peripherals,4,106.98,422.03,354.13,67.9
+1299,2025-10-01,South,Customer_25,Corporate,Monitor,Accessories,1,631.91,644.96,514.96,130.0
+1188,2025-11-22,South,Customer_69,Home Office,Headphones,Accessories,2,248.67,493.99,333.07,160.92
+1170,2025-09-24,West,Customer_58,Home Office,Monitor,Accessories,1,177.98,198.43,136.14,62.29
+1059,2025-01-01,East,Customer_116,Corporate,Headphones,Accessories,1,465.51,449.18,372.29,76.89
+1049,2024-09-30,Central,Customer_118,Home Office,Tablet,Computers,1,293.48,290.73,217.46,73.27
+1236,2025-02-06,South,Customer_16,Corporate,Laptop,Computers,1,358.58,338.02,268.37,69.65
+1253,2024-12-11,Central,Customer_100,Consumer,Monitor,Accessories,1,237.57,233.14,175.22,57.92
+1022,2025-02-17,South,Customer_35,Home Office,Smartphone,Phones,1,427.58,439.93,320.79,119.14
+1161,2025-05-20,Central,Customer_92,Consumer,Printer,Peripherals,1,521.64,521.1,326.54,194.56
+1277,2025-02-23,West,Customer_84,Home Office,Tablet,Computers,2,277.1,575.03,480.28,94.75
+1192,2025-07-17,East,Customer_42,Corporate,Laptop,Computers,4,574.73,2322.78,1968.08,354.7
+1258,2024-09-10,East,Customer_11,Home Office,Tablet,Computers,1,233.9,225.29,140.66,84.63
+1150,2025-07-31,South,Customer_101,Corporate,Smartphone,Phones,5,358.63,1698.33,1156.56,541.77
+1131,2025-07-07,West,Customer_36,Corporate,Tablet,Computers,1,178.99,187.51,127.11,60.4
+1152,2025-07-10,West,Customer_87,Corporate,Headphones,Accessories,1,299.55,312.58,242.56,70.02
+1100,2025-05-13,North,Customer_69,Consumer,Monitor,Accessories,1,157.44,147.53,106.51,41.02
+1088,2025-05-07,Central,Customer_8,Consumer,Monitor,Accessories,1,268.38,294.86,188.49,106.37
+1215,2025-02-19,South,Customer_67,Home Office,Headphones,Accessories,5,323.56,1568.96,1219.31,349.65
+1122,2025-04-06,Central,Customer_80,Corporate,Smartphone,Phones,2,413.06,786.99,546.73,240.26
+1300,2024-02-02,Central,Customer_113,Home Office,Monitor,Accessories,1,180.56,170.8,141.16,29.64
+1021,2025-05-06,East,Customer_48,Consumer,Printer,Peripherals,4,17.68,69.51,43.34,26.17
+1189,2024-04-22,West,Customer_73,Home Office,Laptop,Computers,3,550.08,1783.41,1193.67,589.74
+1072,2025-04-21,North,Customer_52,Consumer,Printer,Peripherals,2,249.75,488.86,351.52,137.34
+1107,2025-05-04,East,Customer_114,Consumer,Tablet,Computers,1,560.06,505.6,372.74,132.86
+1271,2024-02-23,Central,Customer_64,Home Office,Smartphone,Phones,1,410.16,418.37,277.61,140.76
+1103,2025-11-05,South,Customer_107,Corporate,Smartphone,Phones,3,442.9,1447.16,1040.73,406.43
